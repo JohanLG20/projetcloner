@@ -2,5 +2,6 @@
     "files.autoSave": "afterDelay",
     "css.format.spaceAroundSelectorSeparator": false,
     "html.format.indentInnerHtml": true,
-    "markdown.extension.completion.enabled": true
+    "markdown.extension.completion.enabled": true,
+    "markdown.editor.updateLinksOnPaste.enabled": true
 }
